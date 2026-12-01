@@ -1,6 +1,6 @@
 [project]
 name = "pyorder"
-version = "1.1.8"
+version = "1.1.9"
 description = "A Python linter for ordering source code."
 readme = "README.md"
 requires-python = ">=3.12"
